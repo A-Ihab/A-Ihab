@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm A. Ehab
 
-<!--
-**A-Ihab/A-Ihab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer building Telegram games and interactive web experiences.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **CLASH** - Telegram-based duel game
+- **CLASH ARENA** - Competitive arena experience for CLASH
+- **City Mania** - Interactive city simulator
+- **Pharma-con** - Pharmacy management system
+- **Digital Market** - Three.js storefront with a Node.js backend
+
+## Tech I work with
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+
+## Currently
+
+Building, experimenting, and improving projects across games, simulations, and web applications.
